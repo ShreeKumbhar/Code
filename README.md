@@ -378,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/ShreeKumbhar/Code/tree/master/0096-unique-binary-search-trees) |
+| [0145-binary-tree-postorder-traversal](https://github.com/ShreeKumbhar/Code/tree/master/0145-binary-tree-postorder-traversal) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/ShreeKumbhar/Code/tree/master/0096-unique-binary-search-trees) |
+| [0145-binary-tree-postorder-traversal](https://github.com/ShreeKumbhar/Code/tree/master/0145-binary-tree-postorder-traversal) |
 ## Interactive
 |  |
 | ------- |
@@ -400,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/ShreeKumbhar/Code/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ShreeKumbhar/Code/tree/master/0032-longest-valid-parentheses) |
+| [0145-binary-tree-postorder-traversal](https://github.com/ShreeKumbhar/Code/tree/master/0145-binary-tree-postorder-traversal) |
 | [0503-next-greater-element-ii](https://github.com/ShreeKumbhar/Code/tree/master/0503-next-greater-element-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ShreeKumbhar/Code/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/ShreeKumbhar/Code/tree/master/1130-minimum-cost-tree-from-leaf-values) |
@@ -562,4 +565,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/ShreeKumbhar/Code/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/ShreeKumbhar/Code/tree/master/0078-subsets) |
 | [0784-letter-case-permutation](https://github.com/ShreeKumbhar/Code/tree/master/0784-letter-case-permutation) |
+## Depth-First Search
+|  |
+| ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/ShreeKumbhar/Code/tree/master/0145-binary-tree-postorder-traversal) |
 <!---LeetCode Topics End-->
