@@ -307,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/ShreeKumbhar/Code/tree/master/1143-longest-common-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/ShreeKumbhar/Code/tree/master/1189-maximum-number-of-balloons) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/ShreeKumbhar/Code/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
+| [1844-replace-all-digits-with-characters](https://github.com/ShreeKumbhar/Code/tree/master/1844-replace-all-digits-with-characters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ShreeKumbhar/Code/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2942-find-words-containing-character](https://github.com/ShreeKumbhar/Code/tree/master/2942-find-words-containing-character) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/ShreeKumbhar/Code/tree/master/3090-maximum-length-substring-with-two-occurrences) |
